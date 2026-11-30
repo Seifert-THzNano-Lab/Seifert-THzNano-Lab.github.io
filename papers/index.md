@@ -180,7 +180,7 @@ link=item.link
   <div class="year-content">
     {% for item in year_group.items %}
     <div>
-      {% include citation.html lookup=item.id style="rich" %}
+      {% include citation.html citation=item style="rich" %}
     </div>
     {% endfor %}
   </div>
