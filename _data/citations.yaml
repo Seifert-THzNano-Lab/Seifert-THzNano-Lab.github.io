@@ -47,34 +47,32 @@
   plugin: google-scholar.py
   file: google-scholar.yaml
 - id: doi:10.1038/s41377-026-02468-2
-  title: Spatiotemporal terahertz emission nanoscopy of spintronic photocurrent
+  title: Spatiotemporal Terahertz Emission Nanoscopy of Spintronic Photocurrents
   authors:
   - Paries
-  - Felix
+  - F.
   - Rouzegar
-  - Reza
+  - R.
   - Cai
-  - Jiahua
+  - J.
   - Dai
-  - Mingcong
+  - M.
   - Selz
-  - Felix
+  - F.
   - Koelbel
-  - Johanna
+  - J.
   - Lezier
-  - Geoffrey
-  - Tiercelin
-  - Nicolas
+  - G.
   - Molter
-  - Daniel
+  - D.
   - Mittleman
-  - Daniel M.
-  - von Freymann
-  - Georg
+  - D. M.
+  - Freymann
+  - G. von
   - Wu
-  - Xiaojun
+  - X.
   - <b>Seifert
-  - Tom S.</b>
+  - T. S.</b>
   publisher: 'Light: Science &amp; Applications (2026)'
   date: '2026-01-01'
   link: https://doi.org/10.1038/s41377-026-02468-2
@@ -224,41 +222,6 @@
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
   file: google-scholar.yaml
-- id: arxiv:2507.00977
-  title: Ultrafast electron heating as the dominant driving force of photoinduced
-    terahertz spin currents
-  authors:
-  - Rouzegar
-  - Reza
-  - Jimenez-Cavero
-  - Pilar
-  - Gueckstock
-  - Oliver
-  - Wahada
-  - Mohamed Amine
-  - Remy
-  - Quentin
-  - Lucas
-  - Irene
-  - Jacob
-  - Gerhard
-  - "Kl\xE4ui"
-  - Mathias
-  - Hehn
-  - Michel
-  - Woltersdorf
-  - Georg
-  - Kampfrath
-  - Tobias
-  - <b>Seifert
-  - T</b>om. S.
-  publisher: arXiv (2025)
-  date: '2025-01-01'
-  link: https://arxiv.org/abs/2507.00977
-  year: '2025'
-  gsid: D0MpIxEAAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
 - id: doi:10.1103/n1nw-2wyg
   title: Terahertz time-domain signatures of the inverse Edelstein effect in topological-insulator|ferromagnet
     heterostructures
@@ -300,6 +263,41 @@
   publisher: Physical Review Applied (2025)
   date: '2025-01-01'
   link: https://doi.org/10.1103/n1nw-2wyg
+  year: '2025'
+  gsid: D0MpIxEAAAAJ
+  plugin: google-scholar.py
+  file: google-scholar.yaml
+- id: arxiv:2507.00977
+  title: Ultrafast electron heating as the dominant driving force of photoinduced
+    terahertz spin currents
+  authors:
+  - Rouzegar
+  - Reza
+  - Jimenez-Cavero
+  - Pilar
+  - Gueckstock
+  - Oliver
+  - Wahada
+  - Mohamed Amine
+  - Remy
+  - Quentin
+  - Lucas
+  - Irene
+  - Jacob
+  - Gerhard
+  - "Kl\xE4ui"
+  - Mathias
+  - Hehn
+  - Michel
+  - Woltersdorf
+  - Georg
+  - Kampfrath
+  - Tobias
+  - <b>Seifert
+  - T</b>om. S.
+  publisher: arXiv (2025)
+  date: '2025-01-01'
+  link: https://arxiv.org/abs/2507.00977
   year: '2025'
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
@@ -405,41 +403,98 @@
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
   file: google-scholar.yaml
-- id: ''
-  title: Terahertz switching of antiferromagnetic order by N\'eel spin-orbit torques
+- id: arxiv:2512.23397
+  title: "Terahertz switching of antiferromagnetic order by N\xE9el spin-orbit torques"
   authors:
-  - Y Behovits
-  - AL Chekhov
-  - A Ruge
-  - R Rouzegar
-  - BR Serrano
-  - AP Fellows
-  - '...'
-  publisher: arXiv preprint arXiv:2512. (2025)
+  - Behovits
+  - Yannic
+  - Chekhov
+  - Alexander L.
+  - Ruge
+  - Amon
+  - Rouzegar
+  - Reza
+  - Serrano
+  - Bruno Rosinus
+  - Fellows
+  - Alexander P.
+  - John
+  - Ben
+  - "Th\xE4mer"
+  - Martin
+  - Reimers
+  - Sonka
+  - Renner
+  - Fynn
+  - Dannegger
+  - Tobias
+  - Nowak
+  - Ulrich
+  - <b>Seifert
+  - Tom S.</b>
+  - "Kl\xE4ui"
+  - Mathias
+  - Jourdan
+  - Martin
+  - Kampfrath
+  - Tobias
+  publisher: arXiv (2025)
   date: '2025-01-01'
+  link: https://arxiv.org/abs/2512.23397
   year: '2025'
-  link: https://scholar.google.com/scholar?q=%22Terahertz%20switching%20of%20antiferromagnetic%20order%20by%20N%5C%27eel%20spin-orbit%20torques%22
-  link_label: Google Scholar
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
   file: google-scholar.yaml
-- id: ''
+- id: arxiv:2507.00360
   title: Femtosecond photocurrents by the Dresselhaus bulk spin-galvanic effect in
     an inversion-asymmetric ferromagnet
   authors:
-  - J Tong
-  - Z Kaspar
-  - A Alostaz
-  - R Rouzegar
-  - C In
-  - T Titze
-  - M Staabs
-  - '...'
-  publisher: arXiv preprint arXiv:2507. (2025)
+  - Tong
+  - Junwei
+  - Kaspar
+  - Zdenek
+  - Alostaz
+  - Afnan
+  - Rouzegar
+  - Reza
+  - In
+  - Chihun
+  - Titze
+  - Tim
+  - Staabs
+  - Maximilian
+  - Bierhance
+  - Genaro
+  - Wu
+  - Yanzhao
+  - Grisk
+  - Holger
+  - Walowski
+  - Jakob
+  - "M\xFCnzenberg"
+  - Markus
+  - Gerhard
+  - Felicitas
+  - Kleinlein
+  - Johannes
+  - "Kie\xDFling"
+  - Tobias
+  - Gould
+  - Charles
+  - Molenkamp
+  - Laurens W.
+  - Zhang
+  - Xianmin
+  - Steil
+  - Daniel
+  - <b>Seifert
+  - Tom S.</b>
+  - Kampfrath
+  - Tobias
+  publisher: arXiv (2025)
   date: '2025-01-01'
+  link: https://arxiv.org/abs/2507.00360
   year: '2025'
-  link: https://scholar.google.com/scholar?q=%22Femtosecond%20photocurrents%20by%20the%20Dresselhaus%20bulk%20spin-galvanic%20effect%20in%20an%20inversion-asymmetric%20ferromagnet%22
-  link_label: Google Scholar
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
   file: google-scholar.yaml
@@ -501,14 +556,14 @@
   - Alkisti
   - Sleziona
   - Vivien
-  - "Parra L\xF3pez"
-  - Luis E.
+  - "L\xF3pez"
+  - Luis E. Parra
   - Behovits
   - Yannic
   - Schulz
   - Fabian
-  - "Mart\xEDn Saban\xE9s"
-  - Natalia
+  - "Saban\xE9s"
+  - "Natalia Mart\xEDn"
   - Kampfrath
   - Tobias
   - Wolf
@@ -517,7 +572,7 @@
   - Tom S.</b>
   - "M\xFCller"
   - Melanie
-  publisher: Applied Physics Letters (2024)
+  publisher: Appl. Phys. Lett. 125, (2024)
   date: '2024-01-01'
   link: https://doi.org/10.1063/5.0214469
   year: '2024'
@@ -1169,7 +1224,7 @@
   - Pietro
   - Stepanow
   - Sebastian
-  publisher: Nano Letters (2022)
+  publisher: American Chemical Society (2022)
   date: '2022-01-01'
   link: https://doi.org/10.1021/acs.nanolett.2c00980
   year: '2022'
@@ -1431,18 +1486,6 @@
   gsid: D0MpIxEAAAAJ
   plugin: google-scholar.py
   file: google-scholar.yaml
-- id: doi:10.1021/acs.nanolett.2c00980.s002
-  title: 'Supplementary information: Electron paramagnetic resonance of alkali metal
-    atoms and dimers on ultrathin MgO'
-  authors:
-  - ''
-  publisher: American Chemical Society (2022)
-  date: '2022-01-01'
-  link: https://doi.org/10.1021/acs.nanolett.2c00980.s002
-  year: '2022'
-  gsid: D0MpIxEAAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
 - id: doi:10.1063/5.0080357
   title: Spintronic Sources of Ultrashort Terahertz Electromagnetic Pulses
   authors:
@@ -1688,10 +1731,10 @@
   plugin: google-scholar.py
   file: google-scholar.yaml
 - id: doi:10.1103/physrevapplied.16.064047
-  title: Optically Gated Terahertz-Field-Driven Switching of Antiferromagnetic
+  title: Optically gated terahertz-field-driven switching of antiferromagnetic CuMnAs
   authors:
   - Heitz
-  - J.J.F.
+  - J. J. F.
   - "N\xE1dvorn\xEDk"
   - L.
   - Balos
@@ -1699,9 +1742,9 @@
   - Behovits
   - Y.
   - Chekhov
-  - A.L.
+  - A. L.
   - <b>Seifert
-  - T.S.</b>
+  - T. S.</b>
   - "Olejn\xEDk"
   - K.
   - "Ka\u0161par"
@@ -1711,7 +1754,7 @@
   - "Nov\xE1k"
   - V.
   - Campion
-  - R.P.
+  - R. P.
   - Wolf
   - M.
   - Jungwirth
