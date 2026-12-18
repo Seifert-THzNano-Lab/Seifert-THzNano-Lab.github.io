@@ -5,12 +5,12 @@
   abstract: "The emerging field of orbitronics exploits the electron orbital momentum L. Compared to spin-polarized electrons, L may allow the transfer of magnetic information with considerably higher density over longer distances in more materials. However, direct experimental observation of L currents, their extended propagation lengths and their conversion into charge currents has remained challenging."
   link: "https://doi.org/10.1038/s41565-023-01470-8"
 
-- title: "Tunable ultrabroadband hybrid terahertz emitter combining a spintronic and a GaSe source"
-  image: "images/hybrid_emitter.png"
-  journal: "Applied Physics Letters (2024)"
-  authors: "Alostaz,..., Seifert"
-  abstract: "Terahertz (THz) time-domain spectroscopy (TDS) is a sensitive approach to material characterization. It critically relies on a sufficiently large bandwidth, which is not straightforwardly available in typical THz-TDS systems that are often limited to below 3 THz. Here, we introduce a hybrid THz-source concept based on a spintronic THz emitter (STE)."
-  link: "https://doi.org/10.1063/5.0226564"
+- title: "Spatiotemporal terahertz emission nanoscopy of spintronic photocurrents"
+  image: "images/lsa_thz_emission_nanoscopy.jpg"
+  journal: "Light: Science & Applications (2026)"
+  authors: "Paries,..., Seifert"
+  abstract: "Capturing ultrafast spin and charge photocurrents on nanoscopic scales is essential for fundamental research in physics and engineering, as well as for future applications, such as novel spinorbitronic devices. Accessing the fundamental dynamics driven by changes in electronic energy, linear momentum, and angular momentum requires probing at its native spatiotemporal scales: femtoseconds and nanometers. However, experimental approaches achieving this simultaneous resolution remain scarce and instrumentally demanding."
+  link: "https://doi.org/10.1038/s41377-026-02468-2"
 
 - title: "Ultrafast electron heating as the dominant driving force of photoinduced terahertz spin currents"
   image: "images/400vs800.png"
